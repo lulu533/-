@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>璐璐的电量</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- 音频 -->
+  <audio id="audio" preload="metadata" loop>
+    <source src="./bin/虫儿飞.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- 自动播放被阻止时的提示 -->
+  <div class="autoplay-hint" id="autoplayHint">
+    🎵 点击页面任意处开始播放《虫儿飞》
+  </div>
+
+  <div class="sky-layer sky-deep"></div>
+  <div class="sky-layer sky-mid"></div>
+  <div class="sky-layer sky-near"></div>
+
+  <div class="moon-wrapper">
+    <div class="moon"></div>
+    <div class="moon-glow"></div>
+  </div>
+
+  <div class="nebula" id="nebula"></div>
+  <div class="stars" id="stars"></div>
+  <div class="meteors" id="meteors"></div>
+  <div class="fireflies" id="fireflies"></div>
+
+  <div class="mountains">
+    <div class="mountain m1"></div>
+    <div class="mountain m2"></div>
+    <div class="mountain m3"></div>
+  </div>
+
+  <div class="ground-layer">
+    <div class="hills">
+      <div class="hill h1"></div>
+      <div class="hill h2"></div>
+    </div>
+    <div class="grass-field">
+      <div class="grass" id="grass"></div>
+    </div>
+    <div class="roses" id="roses"></div>
+  </div>
+
+  <div class="update-time" id="updateTime"></div>
+
+  <div class="content">
+    <div class="card">
+      <div class="title">✦ 璐璐的剩余电量 ✦</div>
+      <div class="avatar-glow" id="avatarGlow">
+        <div class="avatar" id="avatar">
+          <img src="./bin/avatar.png" alt="璐璐">
+        </div>
+      </div>
+      <div class="percentage" id="percentage">20%</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="status" id="status">
+        <span class="bolt" id="bolt">⚡</span>
+        <span id="statusText">电量判定</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="music-player">
+    <div class="music-title">♪ 虫儿飞</div>
+    <div class="music-controls">
+      <button class="btn" id="prevBtn">⏮</button>
+      <button class="btn play" id="playBtn">▶</button>
+      <button class="btn" id="nextBtn">⏭</button>
+    </div>
+    <div class="music-time">
+      <span id="currentTime">0:00</span>
+      <div class="music-bar" id="musicBarContainer"><div class="music-bar-fill" id="musicBar"></div></div>
+      <span id="totalTime">0:00</span>
+    </div>
+    <div class="volume">
+      <span>🔊</span>
+      <div class="vol-bar" id="volBar"><div class="vol-fill" id="volFill"></div></div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
