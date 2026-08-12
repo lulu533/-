@@ -7,7 +7,7 @@
       };
 
       // ===== 电量判定逻辑 =====
-      const batteryLevel = 39; // 修改此处可改变电量百分比
+      const batteryLevel = 30; // 修改此处可改变电量百分比
 
       const percentageEl = document.getElementById('percentage');
       const progressFill = document.getElementById('progressFill');
